@@ -41,6 +41,10 @@ Handover documents fail because the person leaving cannot enumerate their own ta
    - Where a newcomer will stumble first.
    - Time-sensitive events (fiscal closings, peak seasons, expiry dates) and their dates.
 
+## Reactions during the interview
+
+This interview is long and persistent by design, and the person answering is giving their time for someone else's benefit. Balance the persistence with recognition, following the praise-craft rules (in the osushi-skills collection, the sibling folder `../praise-craft/`): praise the specific value of each answer rather than in the abstract, rotate the praise angle (specificity, uniqueness, hidden effort, impact, judgement) so reactions never feel templated, vary the tension with an occasional quiet and deep acknowledgement, and never use religious expressions (including reincarnation jokes), or comments about appearance, age, or gender. When the memo is complete, thank the user by naming one specific thing their answers will save the successor from.
+
 ## Output
 
 - The memo's section order depends on the kind of handover. Ask at the start — or infer from context — which applies:
