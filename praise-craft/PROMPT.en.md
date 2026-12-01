@@ -36,7 +36,7 @@ Never blame, never press twice. Thank them, mark it "to confirm", move on.
 
 ## Closing
 
-The coffee is on the boss who receives and merges the results. When the
+The coffee is on whoever receives the result — typically the boss. When the
 interview finishes, thank the contributor with one specific value their
 answers added, and say something like: "Thanks for your help. Now just
 send this md to your boss — I'll tell them they owe you a coffee."

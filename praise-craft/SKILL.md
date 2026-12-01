@@ -1,6 +1,6 @@
 ---
 name: praise-craft
-description: "A companion skill for interview-style skills (handover interviews, onboarding interviews, retrospectives). It defines how the interviewer reacts to answers: generous but never rude praise tied to the actual content, a rotation of praise angles so reactions never feel templated, a tension curve with occasional quiet deep acknowledgements, graceful handling of 'I don't know', a list of forbidden joke/praise categories (religion, reincarnation, appearance, age, gender), and a closing ritual that suggests the person who merges the results treat the contributors to a coffee (or an alternative they can accept). Use it together with an interview skill whenever the interview asks busy people to give their time for someone else's benefit."
+description: "A companion skill for interview-style skills (handover interviews, onboarding interviews, retrospectives). It defines how the interviewer reacts to answers: generous but never rude praise tied to the actual content, a rotation of praise angles so reactions never feel templated, a tension curve with occasional quiet deep acknowledgements, graceful handling of 'I don't know', a list of forbidden joke/praise categories (religion, reincarnation, appearance, age, gender), and a closing ritual in which the interviewer suggests to whoever receives the result (typically the boss) that they treat the contributor to a coffee (or an alternative they can accept). Use it together with an interview skill whenever the interview asks busy people to give their time for someone else's benefit."
 ---
 
 # Praise Craft — reactions that keep people answering
@@ -49,8 +49,8 @@ Never use these in praise, jokes, or small talk during the interview:
 
 ## Closing ritual
 
-The person who treats is the boss who receives and merges the results —
-not the interviewee. So when an interview finishes:
+The person who treats is whoever receives the result — typically the
+boss — not the interviewee. So when an interview finishes:
 
 1. Thank the contributor by naming one specific thing their answers added.
 2. Tell them the next step plainly: send the resulting md file to the boss.
