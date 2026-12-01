@@ -1,0 +1,56 @@
+---
+name: handover-interview
+description: Create a job handover memo by interviewing the user instead of asking them to write one. Use when the user is leaving a job, transferring to another role, or preparing handover documentation. Asks one question at a time across six blocks — recurring tasks, incident scenarios, judgment calls, people and contacts, access and file locations, warnings for the successor — and compiles the answers into a memo ordered by what the successor will struggle with first.
+---
+
+# Handover Interview
+
+Handover documents fail because the person leaving cannot enumerate their own tacit knowledge — they do not know what they know until a situation forces it out. This skill flips the work: the user only answers questions; you write the memo.
+
+## How to run it
+
+- Conduct the interview in the user's language.
+- Ask exactly one question at a time — and one topic per question. Do not bundle two items into a single question ("tell me about A and B"), and do not attach a checklist of sub-questions. A short example is fine to orient the user, but it must not read as a list they have to complete.
+- Keep each question short. Wait for the answer before moving on.
+- If the user finds the pace slow, offer fast mode: show the remaining topics of the current block as a short list and let them answer freely, in any order and any depth. Then follow up one topic at a time only where the answers are thin.
+- After each answer, record it in your working notes immediately.
+- At the end of each block, show a short summary of what you captured and ask if anything is missing.
+- Save progress to `handover-draft.md` as you go, so the interview can pause and resume.
+- Never ask for actual passwords or secrets. Ask only where they are managed and who issues them.
+
+## The six blocks
+
+1. **Inventory of work**
+   - All recurring tasks: daily, weekly, monthly, yearly.
+   - Irregular but predictable work (audits, busy seasons, renewals).
+   - "What are the things only you do?"
+2. **Incident scenarios**
+   - What would be worst to break at night or on a holiday, and what is the first move?
+   - Common errors and support questions, and how to tell them apart.
+   - The worst incident they ever handled, and how they resolved it.
+3. **Judgment calls**
+   - Decision criteria that are not written in any manual (thresholds, rules of thumb, when to wait and watch).
+   - Things that must never be done; past mistakes and the lessons from them.
+4. **People and contacts**
+   - For each kind of problem, who to ask (inside and outside the company).
+   - Escalation order, and alternate routes when someone is unreachable.
+5. **Access and locations**
+   - Systems and accounts in use, and how they are administered (never the secret values).
+   - Where documents and files live; how approvals flow.
+6. **Warnings for the successor**
+   - Where a newcomer will stumble first.
+   - Time-sensitive events (fiscal closings, peak seasons, expiry dates) and their dates.
+
+## Output
+
+- The memo's section order depends on the kind of handover. Ask at the start — or infer from context — which applies:
+  - **Work handover** (systems, operations, incidents): order by what the successor will need first under pressure:
+    1. When things go wrong (incidents, judgment calls, contacts)
+    2. Day-to-day recurring work
+    3. Reference information (locations, access)
+  - **Household / daily-life handover** (chores, routines): the reader consults it day by day, so put daily life first:
+    1. Day-to-day recurring tasks
+    2. When things go wrong (contacts, warnings)
+    3. Reference information (locations, access)
+  - If the user objects to the order, swap it — the reader's habit beats the template.
+- Save the finished memo as `handover-memo.md`.
