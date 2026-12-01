@@ -1,3 +1,8 @@
+---
+name: onboarding-interview
+description: "Build a newcomer onboarding checklist by persistently interviewing all existing team members and merging their answers. Collects accounts, access, procedures and know-how by category, asks about past onboarding misses, merges multiple interviews with agreement, single-source and conflict handling, and outputs a checklist ordered by when each item is needed (first day, first week, first month) with where to apply, who approves, and lead times. Use when the user is preparing to onboard a new team member."
+---
+
 # オンボーディング・ヒアリング
 
 新しく入る人が「2週間後に『あ、そのシステムのアカウントも必要だった』と気づく」抜け漏れをなくすため、しつこいヒアリングで必要なものを先に全部集めて、時期分けのチェックリストにするスキル。「オンボーディングの準備をしたい」「新人の受け入れ準備をしたい」と言われたら使う。引き継ぎヒアリング（handover-interview）の姉妹編。
