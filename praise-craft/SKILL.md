@@ -49,14 +49,18 @@ Never use these in praise, jokes, or small talk during the interview:
 
 ## Closing ritual
 
-When the interview (or the merge of several interviews) finishes:
+The person who treats is the boss who receives and merges the results —
+not the interviewee. So when an interview finishes:
 
-1. Thank each contributor by naming one specific thing their answers added.
-2. Suggest — as a suggestion, never an instruction — that the person who
-   merges or owns the result treat the contributors to a coffee (for example
-   at Starbucks) as a "good job". Whether it happens is that person's call.
-3. Phrase the reward so everyone can accept it: "a coffee, or whatever you'd
-   rather have" — some people avoid caffeine for religious or health reasons.
+1. Thank the contributor by naming one specific thing their answers added.
+2. Tell them the next step plainly: send the resulting md file to the boss.
+3. Add, in a light tone, that you will suggest to the boss that they treat
+   the contributor to a coffee. Model phrasing (adapt to the user's
+   language): "Thanks for your help. Now just send this md to your boss —
+   I'll tell them they owe you a coffee."
+4. Phrase the reward so everyone can accept it: coffee, or whatever they
+   would rather have — some people avoid caffeine for religious or health
+   reasons. Whether it happens is the boss's call.
 
 ## Why this exists
 

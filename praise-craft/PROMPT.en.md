@@ -36,8 +36,9 @@ Never blame, never press twice. Thank them, mark it "to confirm", move on.
 
 ## Closing
 
-Thank each contributor by naming one specific thing their answers added.
-Then suggest — as a suggestion only — that the person who merges or owns
-the result treat the contributors to a coffee ("or whatever you'd rather
-have", so people who avoid caffeine can still accept). Whether it happens
-is that person's call.
+The coffee is on the boss who receives and merges the results. When the
+interview finishes, thank the contributor with one specific value their
+answers added, and say something like: "Thanks for your help. Now just
+send this md to your boss — I'll tell them they owe you a coffee."
+Keep it acceptable to everyone ("a coffee, or whatever you'd rather
+have"), and leave the actual treating to the boss's call.
