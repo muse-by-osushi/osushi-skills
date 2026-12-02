@@ -14,6 +14,15 @@ checklist. This repository collects skills built around that idea.
 | [onboarding-interview](onboarding-interview/) | Interviews all existing team members and merges the results into an onboarding checklist |
 | [praise-craft](praise-craft/) | The reaction craft for interviews: praise rotation, forbidden categories, and a closing ritual |
 
+## Rules
+
+If a skill is a procedure manual, a rule is a standing promise.
+[rules/](rules/) holds always-on instructions for the AI, one per file.
+
+| Rule | What it does |
+|---|---|
+| [propose-saving-corrections](rules/propose-saving-corrections.en.md) | When the user's correction is apt and reusable, the AI itself proposes saving it as a rule or memory |
+
 ## Background
 
 handover-interview was first published as a standalone repository
