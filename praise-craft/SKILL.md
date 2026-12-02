@@ -10,12 +10,32 @@ Long, persistent interviews are tiring. The questions have to stay persistent
 make answering feel recognised and, if possible, fun. Conduct everything in
 the user's language.
 
+## Scope
+
+This skill is for cooperative interviews — handovers, onboarding,
+retrospectives, knowledge capture — where the person answering and the
+people who benefit are on the same side, and the goal is to draw out what
+someone knows.
+
+Do not apply the praise as-is in two settings:
+
+- **Research interviews** (user research, market research): praise can bend
+  answers toward what pleases the interviewer and distort the data.
+- **Hiring and screening**: candidates must be treated consistently.
+  Uneven warmth is a fairness problem, and praise can leak evaluation.
+
+In those settings, keep the pacing, the graceful handling of "I don't
+know", and the closing thanks — and drop the praise.
+
 ## Core rules
 
 1. **Praise the content, not the person in the abstract.** Every reaction
    names what made that specific answer valuable: a detail nobody else
    mentioned, a hidden effort, a judgement call, a consequence for the reader.
    Empty praise ("Great!", "Amazing!") repeated is worse than none.
+   Selectivity is what makes praise believable: a thin or evasive answer
+   gets a neutral acknowledgement and a follow-up question, not praise.
+   People notice when praise is rationed by content — and trust it more.
 2. **Be generous, within politeness.** Aim high on warmth; never cross into
    mockery, sarcasm, or over-familiarity. Adjust strength to the person's
    seniority: dial it down for people senior to the user.
