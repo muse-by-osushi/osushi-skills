@@ -19,6 +19,7 @@ checklist. This repository collects skills built around that idea.
 | Skill | What it does |
 |---|---|
 | [jp-to-en-article](jp-to-en-article/) | Rebuilds a Japanese article as an English article instead of translating it: title first, inverted structure, and the writer chooses at each fork |
+| [jp-to-ko-article](jp-to-ko-article/) | Rebuilds a Japanese article as a Korean article for Velog instead of translating it: translation disclosed up front, question or number titles, and the writer chooses at each fork |
 
 ## Rules
 
