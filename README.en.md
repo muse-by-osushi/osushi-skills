@@ -14,6 +14,12 @@ checklist. This repository collects skills built around that idea.
 | [onboarding-interview](onboarding-interview/) | Interviews all existing team members and merges the results into an onboarding checklist |
 | [praise-craft](praise-craft/) | The reaction craft for interviews: praise rotation, forbidden categories, and a closing ritual |
 
+## Writing
+
+| Skill | What it does |
+|---|---|
+| [jp-to-en-article](jp-to-en-article/) | Rebuilds a Japanese article as an English article instead of translating it: title first, inverted structure, and the writer chooses at each fork |
+
 ## Rules
 
 If a skill is a procedure manual, a rule is a standing promise.
