@@ -1,10 +1,25 @@
 # osushi-skills
 
-A collection of skills that extract knowledge from people's heads through
-interviews.
+A collection of skills that draw out people's tacit knowledge and shape it
+into a form that lands.
 
-Answer an AI's questions, and you get a handover memo or an onboarding
-checklist. This repository collects skills built around that idea.
+Two families live here: "draw out" skills, where answering an AI's questions
+produces a handover memo or an onboarding checklist, and "shape and deliver"
+skills, which rebuild Japanese articles for other language cultures or strip
+the AI feel from a draft.
+
+## Quick start
+
+Each skill ships as a `SKILL.md`. Copy the skill's folder into your tool's
+skills directory:
+
+- **Claude Code**: place the folder in `~/.claude/skills/<skill-name>/`
+  (or `.claude/skills/<skill-name>/` per project) and it loads as a skill
+- **Tools without a skills feature (Cursor and others)**: load the
+  `SKILL.md` contents as a rule or prompt and it works as a procedure manual
+
+Every skill starts by handing it the material to work on. See each skill's
+own README for details.
 
 ## Skills
 
