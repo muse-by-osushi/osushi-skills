@@ -21,7 +21,7 @@ checklist. This repository collects skills built around that idea.
 | [jp-to-en-article](jp-to-en-article/) | Rebuilds a Japanese article as an English article instead of translating it: title first, inverted structure, and the writer chooses at each fork |
 | [jp-to-ko-article](jp-to-ko-article/) | Rebuilds a Japanese article as a Korean article for Velog instead of translating it: translation disclosed up front, question or number titles, and the writer chooses at each fork |
 | [jp-to-vi-article](jp-to-vi-article/) | Rebuilds a Japanese article as a Vietnamese article for Viblo instead of translating it: Vietnamese as the main line, topic-plus-colon titles, and aiming for a measured article worth bookmarking |
-| [de-ai-writing](de-ai-writing/) | Detection and repair for the "AI feel" in drafts: count the tics, cut from the most frequent, and keep claims on the author's side, with the Japanese/English asymmetry |
+| [de-ai-writing](de-ai-writing/) | Detection and repair for the "AI feel" in drafts: count the tics, cut from the most frequent, and keep claims on the author's side, with a note that the tics and the fixes differ between Japanese and English |
 
 ## Rules
 
