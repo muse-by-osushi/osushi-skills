@@ -77,6 +77,14 @@ the piece in that order instead of translating it sentence by sentence.
 
 ## Practical rules
 
+- Verify the facts the metaphor stands on. Separate existence claims
+  from mechanism claims, and check both: confirming that something
+  exists or is famous does not verify any sentence about how it works.
+  Facts that conveniently support the article's metaphor are the
+  highest-risk sentences in the draft — check those against a primary
+  source (the subject's own description) first. When handing over a
+  draft, attach a short list of passages written from inference rather
+  than from a source, so the writer can see which lines are grounded.
 - Convert money examples into dollars instead of yen when the source
   uses yen.
 - Phrase the disclosure to match what actually happened, for example:
