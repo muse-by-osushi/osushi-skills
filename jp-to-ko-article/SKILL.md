@@ -84,3 +84,10 @@ description: "Rebuilds a Japanese article as a Korean article for Velog instead 
 ## Research basis
 
 - The Velog figures in this skill (the 16-35 character title band, first-person and question-mark rates, tag behaviour) come from the author's survey of 2026-12-03: roughly 1,000 Velog trending posts, comparing high-response and low-response posts on title length, person, question marks and tags. Platform behaviour changes; re-survey before leaning on the numbers.
+
+## Done when
+
+- The writer chose the Korean title from presented candidates, inside the 16-35 character band.
+- The translation is disclosed up front, and the measured values are unchanged from the source.
+- Four or five broad tags are set; no tool-name tag leads.
+- The draft is saved in the Velog editor with tags, series and thumbnail as one set, and the publish button is left to the writer.

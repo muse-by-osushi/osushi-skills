@@ -64,3 +64,10 @@ Before editing, list the draft's own offenders, in this order of suspicion. Do n
 - Japanese drafts: at the local-md polish stage, before the note editor (pairs with the note draft publishing workflow).
 - English drafts: out of scope for now (decided 2026-12-04). The English tells are a largely different set (lexical clusters, burstiness, punctuation habits) and need their own pass before this skill can claim them.
 - Translated versions (Korean, Vietnamese): apply the structural items (declarations, triads, uniform length, author presence); language-specific formulas differ and are covered by each platform skill.
+
+## Done when
+
+- The tic list was made from this draft itself and counted; the most frequent tics were cut first.
+- Meaning preservation is verified: numbers, names, facts and claims match the original.
+- At least one genuine wobble or digression survives; the text was not polished into the opposite template.
+- The revision is handed over with the list of what was cut and why.

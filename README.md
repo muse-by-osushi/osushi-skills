@@ -38,6 +38,10 @@ AIに質問されるだけで、引き継ぎメモやオンボーディング・
 |---|---|
 | [propose-saving-corrections](rules/propose-saving-corrections.md) | AIへの指摘が的確で次の改善につながりそうなら、AI側から「ルールやメモリに残す」ことを提案させる |
 
+## 共通仕様と実績
+
+全スキル共通の形式は [SPEC.md](SPEC.md) に、実際に使った記録は [USAGE.md](USAGE.md) に置いています。
+
 ## 経緯
 
 handover-interview は[単独リポジトリ](https://github.com/muse-by-osushi/handover-interview)で公開し、海外のスキルマーケットプレイス Agensi にも掲載されました。このリポジトリは、関連スキルをフォルダで集めた「スキル集」版です。

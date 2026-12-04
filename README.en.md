@@ -47,6 +47,10 @@ If a skill is a procedure manual, a rule is a standing promise.
 |---|---|
 | [propose-saving-corrections](rules/propose-saving-corrections.en.md) | When the user's correction is apt and reusable, the AI itself proposes saving it as a rule or memory |
 
+## Common spec and usage records
+
+The format every skill follows lives in [SPEC.en.md](SPEC.en.md), and the record of real uses in [USAGE.md](USAGE.md).
+
 ## Background
 
 handover-interview was first published as a standalone repository

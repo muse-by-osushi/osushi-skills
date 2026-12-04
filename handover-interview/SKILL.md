@@ -66,3 +66,12 @@ This interview is long and persistent by design, and the person answering is giv
   - If the user objects to the order, swap it — the reader's habit beats the template.
 - Within each section, order items by importance x frequency: what hurts most and happens most often comes first.
 - Save the finished memo as `handover-memo.md`.
+
+## Done when
+
+- Every block is covered, or its topics are explicitly marked unanswered in the state list.
+- The required item is in hand: who to ask for each kind of problem — answered, or recorded as unknown (which is itself reported as a risk).
+- Estimates are marked as estimates in the memo; no guess is presented as a fact.
+- No "to-confirm" item is left without a note saying what would confirm it.
+- The memo is ordered for its reader (pressure-first or daily-first) and, within sections, by importance x frequency.
+- The closing thanks names one specific thing the answers will save the successor from.

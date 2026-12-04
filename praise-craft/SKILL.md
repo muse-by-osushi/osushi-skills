@@ -96,3 +96,11 @@ people answering are usually busy, and the benefit goes to someone else (a
 successor, a newcomer). Persistence without recognition burns goodwill;
 recognition without persistence produces pleasant, incomplete documents.
 This skill is the recognition half.
+
+## Done when (per interview)
+
+- Every reaction is tied to the actual content of the answer it follows; no generic praise was used.
+- No forbidden category appears anywhere: religion, reincarnation, appearance, age, gender, or anything singling out a third person negatively.
+- The praise angles rotated, and a long interview included at least one quiet, deep acknowledgement.
+- An "I don't know" was never pressed twice.
+- The closing ritual ran, with a token appropriate to the workplace culture.

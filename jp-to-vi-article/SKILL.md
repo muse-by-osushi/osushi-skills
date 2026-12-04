@@ -92,3 +92,10 @@ description: "Rebuilds a Japanese article as a Vietnamese article for Viblo inst
 ## Research basis
 
 - The Viblo figures in this skill (normal first-post ranges, the Editors' Choice vote median of 15, bookmark and Reputation behaviour) come from the author's survey of 2026-12-04: the Viblo new feed, Editors' Choice pieces, popular tag pages and the platform's own FAQ and reputation pages, read the same day the skill was written. Platform behaviour changes; re-survey before leaning on the numbers.
+
+## Done when
+
+- The writer chose the title from presented candidates (topic-plus-colon or question form, with a part number for a series).
+- Measured values sit in tables and are unchanged from the source.
+- The greeting and the source disclosure are in place, and four or five broad tags are set.
+- No referral code is included, and the stated expectations match the platform's normal first-post ranges.
