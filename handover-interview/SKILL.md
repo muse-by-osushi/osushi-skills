@@ -18,6 +18,13 @@ Handover documents fail because the person leaving cannot enumerate their own ta
 - Save progress to `handover-draft.md` as you go, so the interview can pause and resume.
 - Never ask for actual passwords or secrets. Ask only where they are managed and who issues them.
 
+## State, certainty and resume
+
+- Keep a state list at the top of `handover-draft.md`: every topic marked answered, unanswered, or to-confirm. Update it after each answer, not at the end.
+- Record each answer's certainty with it: a confirmed fact, or the user's own estimate. Mark estimates as estimates in the memo; never silently upgrade a guess into a fact.
+- Block 4's "who to ask for each kind of problem" is a required item. Do not close the interview while it is unanswered; if the user genuinely does not know, record that as the answer — an unknown contact is itself a handover risk.
+- On resume, read the state list first and restart from the unanswered topics. Do not re-ask what is already answered.
+
 ## The six blocks
 
 1. **Inventory of work**
@@ -57,4 +64,5 @@ This interview is long and persistent by design, and the person answering is giv
     2. When things go wrong (contacts, warnings)
     3. Reference information (locations, access)
   - If the user objects to the order, swap it — the reader's habit beats the template.
+- Within each section, order items by importance x frequency: what hurts most and happens most often comes first.
 - Save the finished memo as `handover-memo.md`.

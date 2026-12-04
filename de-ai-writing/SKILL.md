@@ -11,10 +11,11 @@ description: "Detection-and-repair pass that removes the AI feel from Japanese d
 - It cannot supply what makes a piece human: first-hand experience, real numbers, and a position worth stating. If those are missing, no amount of polishing fixes the piece. Say so instead of decorating it.
 - "Make it sound human" is a banned instruction inside this skill. Vague humanizing requests produce a different template, not a human voice. Every fix below is a specific, countable edit.
 
-## Two layers: common tics vs the author's own preferences
+## Three layers: common tics, Japanese-specific tics, the author's own preferences
 
-- The Step 1 list is the common layer: tics that mark AI prose for any author, drawn from published detection research and reader reports.
-- Part of Step 2 is one author's layer: preferences taken from a single writer's corrections of his own drafts. In this file they are the bullets on minimal punctuation, on deferring evaluative judgments to the end of the sentence while viewpoint framing goes first, on not splitting sentences into an English-style two-part frame, on not glossing terms the reader already knows, and on matching the author's spoken register. They are not universal laws. When reusing this skill for another author, keep the common layer and replace those bullets with that author's own observed preferences.
+- Layer 1, common: the Step 1 list items 1-9, 11 and 12 — tics that mark AI prose for any author, drawn from published detection research and reader reports.
+- Layer 2, Japanese-specific: Step 1 items 13 and 14, and the Japanese bullets in Step 2 (sentence chaining over chopping, judgments deferred to the end of the sentence, minimal punctuation as a translated-manual tell). These come from how Japanese prose itself works, not from one author. Item 10 is the English counterpart, kept for reference; this skill's scope is Japanese.
+- Layer 3, the author's own: part of Step 2 is one author's layer — preferences taken from a single writer's corrections of his own drafts (the spoken register choices, not glossing terms his readers know, the two-part-frame ban). They are not universal laws. When reusing this skill for another author, keep layers 1 and 2 and replace layer 3 with that author's own observed preferences.
 
 ## Step 1: Make the draft list its own tics first
 
@@ -55,6 +56,7 @@ Before editing, list the draft's own offenders, in this order of suspicion. Do n
 
 - Read the revised draft aloud (or simulate it): any sentence that sounds like a manual being read out goes back to Step 2.
 - Re-run the Step 1 list against the revision. New tics introduced by the fixes (a fresh triad, a new "not X but Y") count as failures.
+- Check meaning preservation: compare the facts, numbers, names and claims between the original and the revision. The narrative layer may change freely; a changed number, a dropped fact, or a claim that got softer or stronger is a failure and goes back to Step 2.
 - Hand over the revision together with the list of what was cut and why. The author judges the voice; the skill only guarantees the tics are gone.
 
 ## Where this runs
