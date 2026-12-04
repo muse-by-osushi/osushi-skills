@@ -44,6 +44,11 @@ the piece in that order instead of translating it sentence by sentence.
 
 - Open with a first-person scene or confession in the first one to three
   lines. Do not open with a general claim, a statistic or scene-setting.
+- Disclose the AI assistance within the first two paragraphs, in the
+  author's own plain words (Medium asks for disclosure at the top of the
+  piece; a buried end-note does not count). One honest line is enough:
+  that the draft was built with an AI assistant and the piece is the
+  author's own experience and judgment.
 - Invert the Japanese order: personal anecdote, claim, then evidence,
   with studies and numbers behind the anecdote.
 - Give the piece one spine contrast and let it stand on its own, such as
@@ -94,3 +99,7 @@ the piece in that order instead of translating it sentence by sentence.
   English version is built as a rewrite from the start.
 - Polish the draft as a local file first and show it to the writer
   before any work in the platform editor.
+
+## Research basis
+
+- The platform claims in this skill (Boost eligibility favouring English-first originals, AI-assistance disclosure at the top of a piece) rest on Medium's own Help Center pages as read on 2026-12-02 and 2026-12-03, plus the author's first four Medium posts and their stats. The title and structure conventions are the author's decisions of 2026-12-02, tested on those posts. Re-check the Help Center before leaning on the policy points.

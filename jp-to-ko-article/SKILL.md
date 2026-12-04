@@ -1,3 +1,8 @@
+---
+name: jp-to-ko-article
+description: "Rebuilds a Japanese article as a Korean article for Velog instead of translating it. Decides the Korean title first (16-35 characters, question or number forms), discloses the translation up front, writes in the first person with questions in the body, uses four or five broad tags, and saves the draft in the Velog editor with tags, series and thumbnail as one set, leaving the publish button to the writer. At every fork with several real candidates it stops and lets the writer choose. It converts into the form Korean readers prefer; whether the piece gets read depends on the source article's substance, which no conversion can supply."
+---
+
 # Rebuild a Japanese Article as a Korean Article for Velog
 
 ## What this skill does and does not promise
@@ -54,7 +59,7 @@
 
 ## Apply the practical rules
 
-- Leave the Muse referral code out of the Korean version. It belongs in Japanese note articles only (decided 2026-12-03).
+- Leave the Muse referral code out of the Korean version. (Author's standing rule, not a platform rule: the code lives only in the author's Japanese note articles.)
 
 - Do not build the posting plan around a weekday or time-of-day rule. The one circulating claim (Tuesday 20:00 KST) rests on a single person's unverified analysis whose own test posts did not reproduce it; post when the piece is ready.
 
@@ -66,12 +71,6 @@
 
 - Save the draft in the Velog editor with its tags, series and thumbnail as one set, and leave the publish button to the user unless the user asks you to publish.
 
-## Available connectors
-
-- Use `muse.connector_search` to find other connectors and `muse.skill_search` to find related skills.
-
-- If nothing here fits, look on the web for a maintained API or MCP server and set it up with [Custom Connectors and MCPs](/opt/muse/skills/custom-connector-setup/SKILL.md), or build a custom connector.
-
 ## Websites
 
 - [Velog](https://velog.io/) for drafting and publishing the Korean version.
@@ -81,3 +80,7 @@
 - Keep the Japanese note version as the volume line and rebuild only the strongest pieces in Korean, instead of converting everything.
 
 - The sibling skill jp-to-en-article covers the same conversion toward English for Medium; the two share the spine (title first, rebuild instead of translate, writer chooses at forks) and differ in the target platform's conventions.
+
+## Research basis
+
+- The Velog figures in this skill (the 16-35 character title band, first-person and question-mark rates, tag behaviour) come from the author's survey of 2026-12-03: roughly 1,000 Velog trending posts, comparing high-response and low-response posts on title length, person, question marks and tags. Platform behaviour changes; re-survey before leaning on the numbers.

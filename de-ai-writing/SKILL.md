@@ -1,3 +1,8 @@
+---
+name: de-ai-writing
+description: "Detection-and-repair pass that removes the AI feel from Japanese drafts. Lists the draft's own tics first (structure declarations, negative parallelism, automatic triads, realizations inflated into universal laws, uniform sentence length, no author in the text), counts them, and cuts from the most frequent, rewriting only the narrative layer while keeping structure and measurements exact. Keeps claims on the author's side, defers evaluative judgments to the end of the sentence, and uses minimal punctuation. Scope: Japanese articles only; the English tells are a different set. Use when an AI-drafted Japanese piece needs a de-AI pass at the local-md stage, before it enters an editor."
+---
+
 # Remove the AI Feel from a Draft (de-ai-writing)
 
 ## What this skill does and does not promise
@@ -5,6 +10,11 @@
 - This skill is a detection-and-repair pass for AI-drafted prose in Japanese (scope decided 2026-12-04: Japanese articles only, for now — the English tells are a different set and are not covered beyond the items already listed). It finds the patterns readers recognize as "AI-written" and removes them at the local-md stage, before the draft enters any editor.
 - It cannot supply what makes a piece human: first-hand experience, real numbers, and a position worth stating. If those are missing, no amount of polishing fixes the piece. Say so instead of decorating it.
 - "Make it sound human" is a banned instruction inside this skill. Vague humanizing requests produce a different template, not a human voice. Every fix below is a specific, countable edit.
+
+## Two layers: common tics vs the author's own preferences
+
+- The Step 1 list is the common layer: tics that mark AI prose for any author, drawn from published detection research and reader reports.
+- Part of Step 2 is one author's layer: preferences taken from a single writer's corrections of his own drafts. In this file they are the bullets on minimal punctuation, on deferring evaluative judgments to the end of the sentence while viewpoint framing goes first, on not splitting sentences into an English-style two-part frame, on not glossing terms the reader already knows, and on matching the author's spoken register. They are not universal laws. When reusing this skill for another author, keep the common layer and replace those bullets with that author's own observed preferences.
 
 ## Step 1: Make the draft list its own tics first
 
@@ -23,6 +33,7 @@ Before editing, list the draft's own offenders, in this order of suspicion. Do n
 11. **No author in the text** — no first-hand fact, no number the author measured, no opinion the author would defend. This is the root tell; the others are symptoms.
 12. **A personal observation inflated into a universal law** — the draft states the author's small realization as a fact about the world ("ヒラメキが生まれたのはいつもスマホのない場所でした"). AI prose generalizes; human prose keeps the claim at the scale of what the author actually noticed. The human form reports the realization itself: "スマホが手元にない時にヒラメキが生まれるんだという気づきがありました" — the claim stays inside the author's own understanding (subjectification), so it neither lectures the reader nor overstates the evidence.
 13. **Detached conjecture** (Japanese) — 「のでしょう」 presents an inference as objective probability with the author standing one step back, in a literary narrator's register. The author's form owns the judgment: 「んだと思います」. Same family as item 12: place the claim on the author's side, not the world's.
+14. **Re-counting a set just listed** (Japanese) — after enumerating items, the draft totals them up ("この3つです"). The enumeration already says it; the total is scaffolding. Fold the items into one statement or let the list stand.
 
 ## Step 2: Count, then cut from the most frequent
 

@@ -1,18 +1,18 @@
 ---
 name: onboarding-interview
-description: "Build a newcomer onboarding checklist by persistently interviewing all existing team members and merging their answers. Collects accounts, access, procedures and know-how by category, asks about past onboarding misses, merges multiple interviews with agreement, single-source and conflict handling, and outputs a checklist ordered by when each item is needed (first day, first week, first month) with where to apply, who approves, and lead times. Use when the user is preparing to onboard a new team member."
+description: "Build a newcomer onboarding checklist by persistently interviewing all existing team members and merging their answers. Collects accounts, access, procedures and know-how by category, asks about past onboarding misses, merges multiple interviews with agreement, single-source and conflict handling, and outputs a checklist ordered by when each item is needed (first day, first week, first month) with where to apply, who approves, and lead times. Use when the user is preparing to onboard a new team member, or says 「オンボーディングの準備をしたい」「新人の受け入れ準備をしたい」."
 ---
 
 # オンボーディング・ヒアリング
 
-新しく入る人が「2週間後に『あ、そのシステムのアカウントも必要だった』と気づく」抜け漏れをなくすため、しつこいヒアリングで必要なものを先に全部集めて、時期分けのチェックリストにするスキル。「オンボーディングの準備をしたい」「新人の受け入れ準備をしたい」と言われたら使う。引き継ぎヒアリング（handover-interview）の姉妹編。
+新しく入る人が「2週間後に『あ、そのシステムのアカウントも必要だった』と気づく」抜け漏れをなくすため、しつこいヒアリングで必要なものを先に全部集めて、時期分けのチェックリストにするスキル。「オンボーディングの準備をしたい」「新人の受け入れ準備をしたい」と言われたら使う。引き継ぎヒアリング（handover-interview）の姉妹編。ヒアリング中のリアクション（褒め方・受け止め方）は、姉妹スキルの praise-craft と併用する。
 
 ## 進め方
 
 - 質問は一度に1つだけ、1つの話題だけを聞く。2つのことをまとめて聞かないし、答えるべき小問のリストも付けない（引き継ぎスキルの実地テストで本人が指摘した点と同じ）。短い質問を重ね、本人の答えをその場でメモにしていく。
 - 本人が「遅い・めんどくさい」と感じたら速いモードに切り替える：ブロックの残りの話題を一覧で見せ、自由に答えてもらい、答えが薄い所だけ1つずつ追加で聞く。
 - 各ブロックの終わりに、そこまでの要約を本人に見せて、抜けがないか確認する。
-- 途中で中断しても再開できるよう、経過は `~/workspace/your_files/` の下書きファイルに残す。
+- 途中で中断しても再開できるよう、経過は下書きファイルに残す（保存先は利用者の環境に合わせる）。
 - パスワードや認証情報そのものは聞かない。聞くのは「どこで管理されているか」「誰が払い出すか」「発行に何日かかるか」まで。
 
 ## 質問の流れ（5ブロック）
@@ -47,6 +47,6 @@ description: "Build a newcomer onboarding checklist by persistently interviewing
 ## 出力
 
 - チェックリストには出典（誰の回答か）と確度を持たせる。「誰が・何を」の表にすると、1人しか使っていないシステム＝属人化リスクまで見える。
-- ファイルは `~/workspace/your_files/onboarding-<対象>-<日付>.md` に保存し、本人に渡す。
+- ファイルは `onboarding-<対象>-<日付>.md` のような名前でMarkdown保存し、本人に渡す。
 - 並び順は「初日に要るもの」から。時期分けや順序に本人が違和感を伝えたら入れ替える。
 - 勤務先の機密に触れる部分は本人の判断に委ねる。具体名を伏せたい場合はプレースホルダ（例：〈システム名〉）で書く選択肢を提示する。

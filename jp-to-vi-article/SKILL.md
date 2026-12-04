@@ -1,3 +1,8 @@
+---
+name: jp-to-vi-article
+description: "Rebuilds a Japanese article as a Vietnamese article for Viblo instead of translating it. Vietnamese is the main line; titles take the topic-plus-colon or question form with part numbers, the voice is the first-person of a personal experiment report, measured values go in tables, tags are four or five broad terms, and the piece is built to be bookmarked rather than voted on. At every fork with several real candidates it stops and lets the writer choose. It converts into the form Vietnamese readers prefer; whether the piece gets read depends on the source article's substance, which no conversion can supply."
+---
+
 # Rebuild a Japanese Article as a Vietnamese Article for Viblo
 
 ## What this skill does and does not promise
@@ -58,7 +63,7 @@
 
 ## Apply the practical rules
 
-- Leave the Muse referral code out of the Vietnamese version. It belongs in Japanese note articles only (decided 2026-12-03). A link to the author's public skill collection on GitHub is natural only where it fits the context, as the place where the author's working tools actually live.
+- Leave the Muse referral code out of the Vietnamese version. (Author's standing rule, not a platform rule: the code lives only in the author's Japanese note articles.) A link to the author's public skill collection on GitHub is natural only where it fits the context, as the place where the author's working tools actually live.
 
 - Aim at bookmarks, not votes. On Viblo, bookmarks (clips) are the working currency: hit pieces often carry more bookmarks than votes, a bookmark is worth +3 Reputation, and a "useful article to save" is what gets kept. Build the piece so a reader wants to save it — measured values, a comparison table, a procedure that can be reused.
 
@@ -74,12 +79,6 @@
 
 - Save the draft in the Viblo editor with its tags and series as one set, and leave the publish button to the user unless the user asks you to publish. Confirm the draft-saving behaviour in the editor, because it was not confirmed from outside a logged-in session.
 
-## Available connectors
-
-- Use `muse.connector_search` to find other connectors and `muse.skill_search` to find related skills.
-
-- If nothing here fits, look on the web for a maintained API or MCP server and set it up with [Custom Connectors and MCPs](/opt/muse/skills/custom-connector-setup/SKILL.md), or build a custom connector.
-
 ## Websites
 
 - [Viblo](https://viblo.asia/) for drafting and publishing the Vietnamese version.
@@ -89,3 +88,7 @@
 - Keep the Japanese note version as the volume line and rebuild only the strongest pieces in Vietnamese, instead of converting everything.
 
 - The sibling skills jp-to-en-article and jp-to-ko-article cover the same conversion toward English for Medium and Korean for Velog; the three share the spine (title first, rebuild instead of translate, writer chooses at forks) and differ in the target platform's conventions. The Vietnamese version's closest relatives are the jp-to-ko skill's disclosure and series rules, with Viblo's bookmark culture and title conventions in place of Velog's like-based ones.
+
+## Research basis
+
+- The Viblo figures in this skill (normal first-post ranges, the Editors' Choice vote median of 15, bookmark and Reputation behaviour) come from the author's survey of 2026-12-04: the Viblo new feed, Editors' Choice pieces, popular tag pages and the platform's own FAQ and reputation pages, read the same day the skill was written. Platform behaviour changes; re-survey before leaning on the numbers.
