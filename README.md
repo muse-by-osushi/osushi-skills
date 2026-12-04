@@ -31,6 +31,10 @@ AIに質問されるだけで、引き継ぎメモやオンボーディング・
 
 handover-interview は単独リポジトリ（https://github.com/muse-by-osushi/handover-interview）で公開し、海外のスキルマーケットプレイス Agensi にも掲載されました。このリポジトリは、関連スキルをフォルダで集めた「スキル集」版です。
 
+## フィードバック
+
+使ってみた感想や「ここがうまくいかなかった」、改善案は歓迎します。[Issues](https://github.com/muse-by-osushi/osushi-skills/issues) でお気軽にどうぞ。
+
 ## ライセンス
 
 MIT（各フォルダのLICENSEを参照）
