@@ -21,7 +21,7 @@ This skill removes stylistic tics. It cannot supply the substance that makes a p
 
 ## Usage
 
-Hand it a draft and ask for an AI-feel check. Load SKILL.md as the skill. Japanese drafts are the primary target; English drafts are covered by the English-specific items (AI-vocabulary clusters and kin).
+Hand it a draft and ask for an AI-feel check. Load SKILL.md as the skill. Scope: Japanese articles only (decided 2026-12-04). The English tells are a largely different set and are out of scope for this skill.
 
 ## License
 

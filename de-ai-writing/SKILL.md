@@ -2,7 +2,7 @@
 
 ## What this skill does and does not promise
 
-- This skill is a detection-and-repair pass for AI-drafted prose (Japanese first, English where noted). It finds the patterns readers recognize as "AI-written" and removes them at the local-md stage, before the draft enters any editor.
+- This skill is a detection-and-repair pass for AI-drafted prose in Japanese (scope decided 2026-12-04: Japanese articles only, for now — the English tells are a different set and are not covered beyond the items already listed). It finds the patterns readers recognize as "AI-written" and removes them at the local-md stage, before the draft enters any editor.
 - It cannot supply what makes a piece human: first-hand experience, real numbers, and a position worth stating. If those are missing, no amount of polishing fixes the piece. Say so instead of decorating it.
 - "Make it sound human" is a banned instruction inside this skill. Vague humanizing requests produce a different template, not a human voice. Every fix below is a specific, countable edit.
 
@@ -49,5 +49,5 @@ Before editing, list the draft's own offenders, in this order of suspicion. Do n
 ## Where this runs
 
 - Japanese drafts: at the local-md polish stage, before the note editor (pairs with the note draft publishing workflow).
-- English drafts: before Medium, alongside the jp-to-en rebuild — the English vocabulary and parallelism checks apply there.
+- English drafts: out of scope for now (decided 2026-12-04). The English tells are a largely different set (lexical clusters, burstiness, punctuation habits) and need their own pass before this skill can claim them.
 - Translated versions (Korean, Vietnamese): apply the structural items (declarations, triads, uniform length, author presence); language-specific formulas differ and are covered by each platform skill.
