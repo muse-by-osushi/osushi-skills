@@ -29,7 +29,7 @@ AIに質問されるだけで、引き継ぎメモやオンボーディング・
 
 ## 経緯
 
-handover-interview は単独リポジトリ（https://github.com/muse-by-osushi/handover-interview）で公開し、海外のスキルマーケットプレイス Agensi にも掲載されました。このリポジトリは、関連スキルをフォルダで集めた「スキル集」版です。
+handover-interview は[単独リポジトリ](https://github.com/muse-by-osushi/handover-interview)で公開し、海外のスキルマーケットプレイス Agensi にも掲載されました。このリポジトリは、関連スキルをフォルダで集めた「スキル集」版です。
 
 ## フィードバック
 
