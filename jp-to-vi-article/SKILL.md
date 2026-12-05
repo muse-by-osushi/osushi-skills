@@ -91,7 +91,7 @@ description: "Rebuilds a Japanese article as a Vietnamese article for Viblo inst
 
 ## Research basis
 
-- The Viblo figures in this skill (normal first-post ranges, the Editors' Choice vote median of 15, bookmark and Reputation behaviour) come from the author's survey of 2026-12-04: the Viblo new feed, Editors' Choice pieces, popular tag pages and the platform's own FAQ and reputation pages, read the same day the skill was written. Platform behaviour changes; re-survey before leaning on the numbers.
+- The Viblo figures in this skill (normal first-post ranges, the Editors' Choice vote median of 15, bookmark and Reputation behaviour) come from the author's survey of 2026-12-04: the Viblo new feed, Editors' Choice pieces, popular tag pages and the platform's own FAQ and reputation pages, read the same day the skill was written. These figures are observations from that surveyed sample — correlations, not guaranteed effects. Platform behaviour changes; re-survey before leaning on the numbers.
 
 ## Done when
 

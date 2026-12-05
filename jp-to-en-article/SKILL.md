@@ -102,7 +102,7 @@ the piece in that order instead of translating it sentence by sentence.
 
 ## Research basis
 
-- The platform claims in this skill (Boost eligibility favouring English-first originals, AI-assistance disclosure at the top of a piece) rest on Medium's own Help Center pages as read on 2026-12-02 and 2026-12-03, plus the author's first four Medium posts and their stats. The title and structure conventions are the author's decisions of 2026-12-02, tested on those posts. Re-check the Help Center before leaning on the policy points.
+- The platform claims in this skill (Boost eligibility favouring English-first originals, AI-assistance disclosure at the top of a piece) rest on Medium's own Help Center pages as read on 2026-12-02 and 2026-12-03, plus the author's first four Medium posts and their stats. The title and structure conventions are the author's decisions of 2026-12-02, tested on those posts. Re-check the Help Center before leaning on the policy points. Any figures drawn from the author's own posts are observations from a small sample — correlations, not guaranteed effects.
 
 ## Done when
 
