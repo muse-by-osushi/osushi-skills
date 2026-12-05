@@ -1,13 +1,13 @@
 ---
 name: de-ai-writing
-description: "Detection-and-repair pass that removes the AI feel from Japanese drafts. Lists the draft's own tics first (structure declarations, negative parallelism, automatic triads, realizations inflated into universal laws, uniform sentence length, no author in the text), counts them, and cuts from the most frequent, rewriting only the narrative layer while keeping structure and measurements exact. Keeps claims on the author's side, defers evaluative judgments to the end of the sentence, and uses minimal punctuation. Scope: Japanese articles only; the English tells are a different set. Use when an AI-drafted Japanese piece needs a de-AI pass at the local-md stage, before it enters an editor."
+description: "Detection-and-repair pass that removes the AI feel from Japanese drafts. Lists the draft's own tics first (structure declarations, negative parallelism, automatic triads, realizations inflated into universal laws, uniform sentence length, no author in the text), counts them, and cuts from the most frequent, rewriting only the narrative layer while keeping structure and measurements exact. Keeps claims on the author's side, defers evaluative judgments to the end of the sentence, and uses minimal punctuation. Scope: Japanese articles, with a first set of English tells recorded from a real review cycle. Use when an AI-drafted Japanese piece needs a de-AI pass at the local-md stage, before it enters an editor."
 ---
 
 # Remove the AI Feel from a Draft (de-ai-writing)
 
 ## What this skill does and does not promise
 
-- This skill is a detection-and-repair pass for AI-drafted prose in Japanese (scope decided 2026-12-04: Japanese articles only, for now — the English tells are a different set and are not covered beyond the items already listed). It finds the patterns readers recognize as "AI-written" and removes them at the local-md stage, before the draft enters any editor.
+- This skill is a detection-and-repair pass for AI-drafted prose in Japanese (scope decided 2026-12-04: Japanese articles first — the English tells are a different set; a first set of them, observed in a real review cycle, is recorded in the English section below as of 2026-12-05). It finds the patterns readers recognize as "AI-written" and removes them at the local-md stage, before the draft enters any editor.
 - It cannot supply what makes a piece human: first-hand experience, real numbers, and a position worth stating. If those are missing, no amount of polishing fixes the piece. Say so instead of decorating it.
 - "Make it sound human" is a banned instruction inside this skill. Vague humanizing requests produce a different template, not a human voice. Every fix below is a specific, countable edit.
 
@@ -60,10 +60,25 @@ Before editing, list the draft's own offenders, in this order of suspicion. Do n
 - Check meaning preservation: compare the facts, numbers, names and claims between the original and the revision. The narrative layer may change freely; a changed number, a dropped fact, or a claim that got softer or stronger is a failure and goes back to Step 2.
 - Hand over the revision together with the list of what was cut and why. The author judges the voice; the skill only guarantees the tics are gone.
 
+## English drafts: observations from the 2026-12-05 review cycle
+
+The English side was out of scope when this skill was written. Two external review rounds on "The AI Trap for Intermediates" (Medium) produced a first set of English tells, recorded here as observations, not yet a full pass:
+
+- **Aphorism density at section ends.** One flat, quotable line closing a section is a signature; one at the end of *every* section is a template. Keep the load-bearing one ("You can only filter what surfaces.") and fold the rest into the preceding sentences.
+- **Staccato runs.** In English, a chain of short declaratives reads as AI cadence — the mirror image of Japanese, where the chained long sentence is the human form. Merge some short sentences; let a longer one carry a thought sometimes.
+- **Maxim-style headings.** Headings that all read as proverbs feel designed. Mix in an episode-based heading ("The 'OK' That Meant Nothing") so the outline does not look pre-drawn.
+- **Preview sentences.** "In the story I will tell below…" is the English form of the structure declaration (Step 1, item 1): it announces instead of telling, and duplicates the later passage. Cut it.
+- **Pronoun drift after edits.** A fix written in "you" pasted next to the author's "I" stands out ("I just stop updating it" → "you stop learning"). The Step 3 verification now includes checking subject consistency across edited joins.
+- **One metaphor per piece.** cliff / ground / line / safety net / loop in one essay reads as decoration. Keep the spine metaphor, flatten the rest into plain words.
+- **Clichéd reader address.** "If this sounds familiar…" is a stock bridge. A concrete "you" inside a fact ("the final decision-maker is you") does the same work without the template.
+- **Over-polishing is itself a tell.** The last review's advice was to stop: past a point, more smoothness reads as more AI. This is the English counterpart of "keep at least one wobble."
+
+Reviewer disagreement rule, from the same cycle: when two reviewers split on a line that is the author's own words, the author's words stay.
+
 ## Where this runs
 
 - Japanese drafts: at the local-md polish stage, before the note editor (pairs with the note draft publishing workflow).
-- English drafts: out of scope for now (decided 2026-12-04). The English tells are a largely different set (lexical clusters, burstiness, punctuation habits) and need their own pass before this skill can claim them.
+- English drafts: a first set of tells is recorded in the section above (2026-12-05, from one real review cycle). It is an observation list, not yet a full pass on the level of the Japanese steps.
 - Translated versions (Korean, Vietnamese): apply the structural items (declarations, triads, uniform length, author presence); language-specific formulas differ and are covered by each platform skill.
 
 ## Done when
