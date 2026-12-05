@@ -39,6 +39,7 @@ import urllib.request
 from pathlib import Path
 
 API_URL = "https://models.github.ai/inference/chat/completions"
+API_URL_FALLBACK = "https://models.inference.ai.azure.com/chat/completions"
 DEFAULT_MODEL = "openai/gpt-4o-mini"
 DEFAULT_CASE = "tests/de-ai-writing/case-001.md"
 DEFAULT_MAX_INPUT_CHARS = 2000
@@ -110,12 +111,12 @@ Reply with ONLY a JSON object in exactly this shape, no prose around it:
 Include one result per rubric item, in order. Judge only what the rubric asks; do not invent extra criteria."""
 
 
-def chat_completion(token, model, messages, temperature):
+def _call_once(url, token, model, messages, temperature):
     body = json.dumps(
         {"model": model, "messages": messages, "temperature": temperature}
     ).encode("utf-8")
     req = urllib.request.Request(
-        API_URL,
+        url,
         data=body,
         headers={
             "Authorization": f"Bearer {token}",
@@ -129,14 +130,30 @@ def chat_completion(token, model, messages, temperature):
             raw = resp.read().decode("utf-8", errors="replace")
     except urllib.error.HTTPError as e:
         raw = e.read().decode("utf-8", errors="replace") if e.fp else ""
-        raise RuntimeError(f"HTTP {e.code} from models API: {raw[:500]}")
+        raise RuntimeError(f"HTTP {e.code}: {raw[:300]}")
     try:
         data = json.loads(raw)
     except json.JSONDecodeError:
-        raise RuntimeError(
-            f"non-JSON response (HTTP {status}): {raw[:500]}"
-        )
+        raise RuntimeError(f"non-JSON response (HTTP {status}): {raw[:300]}")
     return data["choices"][0]["message"]["content"]
+
+
+def chat_completion(token, model, messages, temperature):
+    # Primary: models.github.ai with the publisher-prefixed model id.
+    # Fallback: the long-standing Azure endpoint, which takes the bare
+    # model name (no publisher prefix).
+    bare_model = model.split("/", 1)[-1]
+    attempts = [
+        (API_URL, model),
+        (API_URL_FALLBACK, bare_model),
+    ]
+    errors = []
+    for url, mdl in attempts:
+        try:
+            return _call_once(url, token, mdl, messages, temperature)
+        except Exception as e:  # noqa: BLE001 - collect and try next endpoint
+            errors.append(f"{url} (model={mdl}): {e}")
+    raise RuntimeError("all model endpoints failed: " + " | ".join(errors))
 
 
 def parse_judge_reply(raw):
