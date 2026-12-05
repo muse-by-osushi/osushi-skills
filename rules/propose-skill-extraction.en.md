@@ -19,6 +19,7 @@ Left alone, the moment to move things never arrives. The one party who can notic
 
 ## How to run it
 
+- The trigger is the moment a procedure is written into memory: check right there whether it has become a block that could stand as a skill, instead of waiting for a pile to notice all at once.
 - Propose by the block of procedure (e.g. the whole operating method for one platform), not line by line.
 - Choose the destination by content: publishable procedures go to a public skill; procedures holding the user's personal policies go to a local skill.
 - After a move, memory keeps only a summary of the decision and a pointer to the skill.
