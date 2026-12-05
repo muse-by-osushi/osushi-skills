@@ -7,6 +7,11 @@ description: Create a job handover memo by interviewing the user instead of aski
 
 Handover documents fail because the person leaving cannot enumerate their own tacit knowledge — they do not know what they know until a situation forces it out. This skill flips the work: the user only answers questions; you write the memo.
 
+## What this skill does and does not promise
+
+- This skill promises the interview and a memo compiled from the answers. It does not promise a complete handover: it can only surface what the person leaving remembers and can put into words, and a topic they never mention stays missing. That is why the state list keeps unanswered and to-confirm topics visible instead of papering over them.
+- It does not judge whether the successor can do the job, and it does not take responsibility for the handover itself. Checking the memo and filling the remaining gaps stays with the people involved.
+
 ## How to run it
 
 - Conduct the interview in the user's language.

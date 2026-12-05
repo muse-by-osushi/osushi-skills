@@ -16,6 +16,7 @@ instructions.
 | Rule | What it does |
 |---|---|
 | [propose-saving-corrections](propose-saving-corrections.en.md) | When the user's correction is apt and reusable, the AI itself proposes saving it as a rule or memory |
+| [verify-referenced-sources](verify-referenced-sources.en.md) | When writing about what a referenced source contains, open the source and check it first instead of writing from assumption |
 
 ## License
 
