@@ -123,8 +123,19 @@ def chat_completion(token, model, messages, temperature):
             "Accept": "application/json",
         },
     )
-    with urllib.request.urlopen(req, timeout=180) as resp:
-        data = json.loads(resp.read().decode("utf-8"))
+    try:
+        with urllib.request.urlopen(req, timeout=180) as resp:
+            status = resp.status
+            raw = resp.read().decode("utf-8", errors="replace")
+    except urllib.error.HTTPError as e:
+        raw = e.read().decode("utf-8", errors="replace") if e.fp else ""
+        raise RuntimeError(f"HTTP {e.code} from models API: {raw[:500]}")
+    try:
+        data = json.loads(raw)
+    except json.JSONDecodeError:
+        raise RuntimeError(
+            f"non-JSON response (HTTP {status}): {raw[:500]}"
+        )
     return data["choices"][0]["message"]["content"]
 
 
