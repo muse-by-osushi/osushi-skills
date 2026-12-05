@@ -13,7 +13,7 @@ description: "Detection-and-repair pass that removes the AI feel from Japanese d
 
 ## Three layers: common tics, Japanese-specific tics, the author's own preferences
 
-- Layer 1, common: the Step 1 list items 1-9, 11 and 12 — tics that mark AI prose for any author, drawn from published detection research and reader reports.
+- Layer 1, common: the Step 1 list items 1-9, 11, 12 and 15 — tics that mark AI prose for any author, drawn from published detection research and reader reports.
 - Layer 2, Japanese-specific: Step 1 items 13 and 14, and the Japanese bullets in Step 2 (sentence chaining over chopping, judgments deferred to the end of the sentence, minimal punctuation as a translated-manual tell). These come from how Japanese prose itself works, not from one author. Item 10 is the English counterpart, kept for reference; this skill's scope is Japanese.
 - Layer 3, the author's own: part of Step 2 is one author's layer — preferences taken from a single writer's corrections of his own drafts (the spoken register choices, not glossing terms his readers know, the two-part-frame ban). They are not universal laws. When reusing this skill for another author, keep layers 1 and 2 and replace layer 3 with that author's own observed preferences.
 

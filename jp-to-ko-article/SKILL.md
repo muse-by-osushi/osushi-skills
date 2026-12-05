@@ -83,7 +83,7 @@ description: "Rebuilds a Japanese article as a Korean article for Velog instead 
 
 ## Research basis
 
-- The Velog figures in this skill (the 16-35 character title band, first-person and question-mark rates, tag behaviour) come from the author's survey of 2026-12-03: roughly 1,000 Velog trending posts, comparing high-response and low-response posts on title length, person, question marks and tags. Platform behaviour changes; re-survey before leaning on the numbers.
+- The Velog figures in this skill (the 16-35 character title band, first-person and question-mark rates, tag behaviour) come from the author's survey of 2026-12-03: roughly 1,000 Velog trending posts, comparing high-response and low-response posts on title length, person, question marks and tags. These figures are correlations across the surveyed posts, not guaranteed effects: a title inside the band or a first-person voice does not by itself produce the response. Platform behaviour changes; re-survey before leaning on the numbers.
 
 ## Done when
 
