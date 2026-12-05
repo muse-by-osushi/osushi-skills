@@ -9,9 +9,12 @@ For one case file under tests/<skill>/case-NNN.md:
    checklist to the same model and ask for a per-item pass/fail verdict
    as JSON.
 
-The model is served by GitHub Models (free tier). The only credential
-needed is the GITHUB_TOKEN environment variable, which GitHub Actions
-provides automatically; no extra API keys are required.
+The model was served by GitHub Models (free tier). NOTE: GitHub Models
+was retired on 2026-07-30; the endpoint now answers every request with
+HTTP 200 and a plain-text body of "OK". This runner is therefore on
+hold until it is pointed at another inference API. The only credential
+it needed was the GITHUB_TOKEN environment variable, which GitHub
+Actions provides automatically.
 
 The run is report-only: the exit code stays 0 even when rubric items
 fail. A non-zero exit means the run itself errored (missing token,
