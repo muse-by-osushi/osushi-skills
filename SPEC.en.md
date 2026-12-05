@@ -39,4 +39,4 @@ The shared format every skill in this repository follows. New skills are written
 
 ## Tests
 
-- The test-case format is to be defined separately (the remaining open item in Issue #2).
+- The test-case format and how to run the checks are defined in [tests/README.md](tests/README.md). Layer 1 (static checks) is implemented; layer 2 (LLM evaluation) has its case format defined, with the runner still to come.
