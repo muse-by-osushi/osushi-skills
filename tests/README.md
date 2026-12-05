@@ -76,5 +76,6 @@ python3 tests/eval/run_eval.py
 ## 既存のケース
 
 - [de-ai-writing/case-001.md](de-ai-writing/case-001.md)：招待コード段落の推敲（実記事の before/after）
+- [de-ai-writing/case-002.md](de-ai-writing/case-002.md)：英語エッセイのAIっぽさ除去（実記事のレビュー往復から再構成）
 - [jp-to-ko-article/case-001.md](jp-to-ko-article/case-001.md)：ペルソナ実験2部作の韓国語版への組み直し（実記事の before/after）
 - [jp-to-vi-article/case-001.md](jp-to-vi-article/case-001.md)：ペルソナ実験2部作のベトナム語版への組み直し（実記事の before/after）
