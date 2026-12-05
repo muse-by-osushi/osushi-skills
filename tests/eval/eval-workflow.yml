@@ -1,0 +1,35 @@
+# LLM 評価（第2層）の手動実行ワークフロー。
+#
+# インストール方法：このファイルの内容を GitHub のウェブ UI から
+# `.github/workflows/eval.yml` として追加する。
+# （Muse の GitHub 連携にはワークフロー権限がないため、リポジトリ内の
+#   ファイルとして同梱し、配置だけ手動で行う形にしている。）
+#
+# 実行方法：Actions タブ → eval-smoke-test → Run workflow。
+# GitHub Models の無料枠を使い、料金はかからない。必要な権限は
+# GITHUB_TOKEN の models: read のみで、新しい API キーは不要。
+
+name: eval-smoke-test
+
+on:
+  workflow_dispatch:
+    inputs:
+      case:
+        description: "評価するケースファイル"
+        required: false
+        default: "tests/de-ai-writing/case-001.md"
+        type: string
+
+permissions:
+  contents: read
+  models: read
+
+jobs:
+  eval:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Run LLM eval smoke test (report-only)
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 tests/eval/run_eval.py --case "${{ inputs.case }}"

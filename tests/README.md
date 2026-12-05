@@ -23,9 +23,38 @@ python3 tests/static/check_skills.py
 
 - スキルごとに PASS/FAIL を表示し、1件でも失敗があれば終了コードが非ゼロになります。GitHub Actions（`.github/workflows/skill-checks.yml`）が push と pull request のたびに同じチェックを回します。
 
-## 第2層：LLM 評価（ケース形式のみ定義済み、ランナーは未実装）
+## 第2層：LLM 評価（ランナー実装済み・手動実行）
 
-スキルにサンプルの入力を与え、出力が期待どおりかを LLM に判定させる層です。ランナー（GitHub Models を使う想定）はこれから作ります。当面はケースファイルの形式だけを定め、実例を貯めていきます。
+スキルにサンプルの入力を与え、出力が期待どおりかを LLM に判定させる層です。
+
+### ランナー（`tests/eval/run_eval.py`）
+
+依存なしの Python スクリプトで、1ケースについて次の2段階を回します。
+
+1. **生成**：対象スキルの `SKILL.md` を指示として、ケースの Input をモデルに渡し、候補出力を作る
+2. **判定**：Input・候補出力・ルーブリックをモデルに渡し、観点ごとに「満たす／満たさない」と理由を JSON で返させる
+
+結果は観点ごとの PASS/FAIL と `SCORE: n/m` の形で表示されます。レポート専用で、観点が満たされなくても終了コードは 0 のままです（スモークテストとして扱い、最終判断は書き手が行います）。
+
+- モデルは GitHub Models の無料枠を使います。認証は `GITHUB_TOKEN` 環境変数のみで、新しい API キーは要りません。デフォルトのモデルは `openai/gpt-4o-mini`（`--model` で変更可）。
+- ローカルでの確認（API を呼ばないドライラン）：
+
+```sh
+python3 tests/eval/run_eval.py --dry-run
+```
+
+- 実際の実行（`GITHUB_TOKEN` が必要）：
+
+```sh
+python3 tests/eval/run_eval.py
+```
+
+- GitHub Actions では、手動実行（workflow_dispatch）専用のワークフローで回します。同梱の [`eval/eval-workflow.yml`](eval/eval-workflow.yml) の内容を、GitHub のウェブ UI から `.github/workflows/eval.yml` として追加してください（Muse の GitHub 連携にはワークフロー権限がないため、配置だけ手動で行う形にしています）。追加後は Actions タブから `eval-smoke-test` を選んで実行します。対象ケースは実行時に入力できます。
+
+### v1 の対応範囲
+
+- フル実行の対象は、Input が短いケース（既定では 2,000 字まで）です。既定のケースは `de-ai-writing/case-001.md` です。
+- `jp-to-ko-article` と `jp-to-vi-article` のケースは、記事全文（約6,200字）を Input に貼る形式のため、パースとドライランはできますが、生成はスキップされます（上限は `--max-input-chars` で変更できます）。長文ケースの評価は今後の課題です。
 
 ### ケースファイルの形式
 
