@@ -1,0 +1,13 @@
+name: skill-checks
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  static-checks:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Run static skill checks
+        run: python3 tests/static/check_skills.py
