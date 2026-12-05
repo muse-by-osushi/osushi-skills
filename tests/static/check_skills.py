@@ -13,10 +13,13 @@ excluding tests/ itself) against SPEC.md:
    and `name` matches the folder name (SPEC: metadata).
 3. The sections SPEC.md requires are present:
    - Framing (建て付け): what the skill promises and does not promise.
-     Accepted forms: a heading such as "What this skill does and does
-     not promise" / "Scope" / 「建て付け」, or a lead paragraph of at
-     least 80 characters between the title and the first section
-     heading (several skills state their framing as lead prose).
+     Requires a framing section — a heading such as "What this skill
+     does and does not promise" / "Scope" / 「建て付け」 — whose body
+     contains an explicit does-not-promise statement (e.g. "does not
+     promise", "do not", 「約束しない」, 「しないこと」). A lead
+     paragraph alone no longer counts: SPEC.md requires the section,
+     and a long lead used to let skills without any "does not promise"
+     statement pass.
    - Procedure (手順): at least one body section besides the framing,
      completion, research-basis and boilerplate sections.
    - Completion (完了条件 / Done when): a "Done when" (or 「完了条件」)
@@ -47,6 +50,11 @@ RESEARCH_BASIS_REQUIRED = {
 
 FRAMING_HEADING = re.compile(
     r"(does and does not promise|promise|scope|建て付け|約束)", re.IGNORECASE
+)
+NOT_PROMISE = re.compile(
+    r"(does not|do not|cannot|can not|never|"
+    r"約束しない|保証しない|しないこと)",
+    re.IGNORECASE,
 )
 DONE_HEADING = re.compile(r"(done when|完了条件)", re.IGNORECASE)
 RESEARCH_HEADING = re.compile(r"(research basis|調査の出典|出典)", re.IGNORECASE)
@@ -123,17 +131,18 @@ def check_skill(folder):
     lead, sections = split_sections(text)
     headings = [h for h, _ in sections]
 
-    # Framing (建て付け)
-    framing_by_heading = any(FRAMING_HEADING.search(h) for h in headings)
-    framing_by_lead = len(lead) >= 80
+    # Framing (建て付け): a framing section whose body states what the
+    # skill does not promise (SPEC.md, required section 1).
+    framing_bodies = [b for h, b in sections if FRAMING_HEADING.search(h)]
+    framing_ok = any(NOT_PROMISE.search(b) for b in framing_bodies)
+    if framing_ok:
+        framing_detail = "section with does-not-promise statement"
+    elif framing_bodies:
+        framing_detail = "framing section found, no does-not-promise statement"
+    else:
+        framing_detail = "framing section not found"
     results.append(
-        (
-            "framing section (建て付け)",
-            framing_by_heading or framing_by_lead,
-            "heading" if framing_by_heading else (
-                "lead paragraph" if framing_by_lead else "not found"
-            ),
-        )
+        ("framing section (建て付け)", framing_ok, framing_detail)
     )
 
     # Procedure (手順): at least one substantive body section.
