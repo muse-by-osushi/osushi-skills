@@ -59,8 +59,6 @@ description: "Rebuilds a Japanese article as a Korean article for Velog instead 
 
 ## Apply the practical rules
 
-- Leave the Muse referral code out of the Korean version. (Author's standing rule, not a platform rule: the code lives only in the author's Japanese note articles.)
-
 - Do not build the posting plan around a weekday or time-of-day rule. The one circulating claim (Tuesday 20:00 KST) rests on a single person's unverified analysis whose own test posts did not reproduce it; post when the piece is ready.
 
 - When a fork has more than one real candidate, such as the title, the spine contrast or the closing line, stop and present the candidates with a one-line note on each, mark a recommendation, and let the writer choose before building on it.

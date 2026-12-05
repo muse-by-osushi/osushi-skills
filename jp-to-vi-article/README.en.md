@@ -50,7 +50,6 @@ conversion can supply. A newborn post normally sits at tens of views
 with zero votes and zero comments, and even Editors' Choice pieces have
 a median of 15 votes. There is no guarantee of being read.
 
-No referral code goes in (the same decision as for the sibling skills).
 Trending is assigned automatically by the system and is not a target;
 Editors' Choice is human-curated and not a first-post target.
 Reputation does not gate posting.

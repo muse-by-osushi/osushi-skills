@@ -63,7 +63,7 @@ description: "Rebuilds a Japanese article as a Vietnamese article for Viblo inst
 
 ## Apply the practical rules
 
-- Leave the Muse referral code out of the Vietnamese version. (Author's standing rule, not a platform rule: the code lives only in the author's Japanese note articles.) A link to the author's public skill collection on GitHub is natural only where it fits the context, as the place where the author's working tools actually live.
+- A link to the author's public skill collection on GitHub is natural only where it fits the context, as the place where the author's working tools actually live.
 
 - Aim at bookmarks, not votes. On Viblo, bookmarks (clips) are the working currency: hit pieces often carry more bookmarks than votes, a bookmark is worth +3 Reputation, and a "useful article to save" is what gets kept. Build the piece so a reader wants to save it — measured values, a comparison table, a procedure that can be reused.
 
@@ -98,4 +98,4 @@ description: "Rebuilds a Japanese article as a Vietnamese article for Viblo inst
 - The writer chose the title from presented candidates (topic-plus-colon or question form, with a part number for a series).
 - Measured values sit in tables and are unchanged from the source.
 - The greeting and the source disclosure are in place, and four or five broad tags are set.
-- No referral code is included, and the stated expectations match the platform's normal first-post ranges.
+- The stated expectations match the platform's normal first-post ranges.
