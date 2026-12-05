@@ -15,6 +15,7 @@
 | [propose-saving-corrections](propose-saving-corrections.md) | AIへの指摘が的確で次の改善につながりそうなら、AI側から「ルールやメモリに残す」ことを提案させる |
 | [verify-referenced-sources](verify-referenced-sources.md) | 参照先の中身に触れて書くときは、推測で書かず実物を開いて確認してから書く |
 | [ask-one-question-at-a-time](ask-one-question-at-a-time.md) | 判断や返事を求めるときは、質問を一度に1つだけにする。短い返事がどれへの答えか分からなくなるのを防ぐ |
+| [propose-skill-extraction](propose-skill-extraction.md) | 長期メモリに手順として切り出せる知見が溜まったら、AI側からスキルへの移行を提案させる。事実と判断の理由は移行の対象にしない |
 
 ## ライセンス
 

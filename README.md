@@ -39,6 +39,7 @@ AIに質問されるだけで、引き継ぎメモやオンボーディング・
 | [propose-saving-corrections](rules/propose-saving-corrections.md) | AIへの指摘が的確で次の改善につながりそうなら、AI側から「ルールやメモリに残す」ことを提案させる |
 | [verify-referenced-sources](rules/verify-referenced-sources.md) | 参照先の中身に触れて書くときは、推測で書かず実物を開いて確認してから書く |
 | [ask-one-question-at-a-time](rules/ask-one-question-at-a-time.md) | 判断や返事を求めるときは、質問を一度に1つだけにする |
+| [propose-skill-extraction](rules/propose-skill-extraction.md) | 長期メモリに手順として切り出せる知見が溜まったら、AI側からスキルへの移行を提案させる |
 
 ## 共通仕様と実績
 

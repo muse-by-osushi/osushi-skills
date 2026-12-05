@@ -18,6 +18,7 @@ instructions.
 | [propose-saving-corrections](propose-saving-corrections.en.md) | When the user's correction is apt and reusable, the AI itself proposes saving it as a rule or memory |
 | [verify-referenced-sources](verify-referenced-sources.en.md) | When writing about what a referenced source contains, open the source and check it first instead of writing from assumption |
 | [ask-one-question-at-a-time](ask-one-question-at-a-time.en.md) | When asking for a decision or a reply, ask only one question at a time, so a short answer cannot be matched to the wrong question |
+| [propose-skill-extraction](propose-skill-extraction.en.md) | When long-term memory accumulates know-how that could stand alone as a procedure, the AI itself proposes moving it into a skill; facts and the reasons behind decisions stay in memory |
 
 ## License
 
