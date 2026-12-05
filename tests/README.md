@@ -45,3 +45,5 @@ python3 tests/static/check_skills.py
 ## 既存のケース
 
 - [de-ai-writing/case-001.md](de-ai-writing/case-001.md)：招待コード段落の推敲（実記事の before/after）
+- [jp-to-ko-article/case-001.md](jp-to-ko-article/case-001.md)：ペルソナ実験2部作の韓国語版への組み直し（実記事の before/after）
+- [jp-to-vi-article/case-001.md](jp-to-vi-article/case-001.md)：ペルソナ実験2部作のベトナム語版への組み直し（実記事の before/after）
