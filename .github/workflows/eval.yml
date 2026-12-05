@@ -1,0 +1,24 @@
+name: eval-smoke-test
+
+on:
+  workflow_dispatch:
+    inputs:
+      case:
+        description: "評価するケースファイル"
+        required: false
+        default: "tests/de-ai-writing/case-001.md"
+        type: string
+
+permissions:
+  contents: read
+  models: read
+
+jobs:
+  eval:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Run LLM eval smoke test (report-only)
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 tests/eval/run_eval.py --case "${{ inputs.case }}"
