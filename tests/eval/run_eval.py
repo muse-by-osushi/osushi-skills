@@ -35,11 +35,12 @@ import os
 import re
 import sys
 import urllib.error
+import urllib.parse
 import urllib.request
 from pathlib import Path
 
 API_URL = "https://models.github.ai/inference/chat/completions"
-API_URL_FALLBACK = "https://models.inference.ai.azure.com/chat/completions"
+
 DEFAULT_MODEL = "openai/gpt-4o-mini"
 DEFAULT_CASE = "tests/de-ai-writing/case-001.md"
 DEFAULT_MAX_INPUT_CHARS = 2000
@@ -115,45 +116,54 @@ def _call_once(url, token, model, messages, temperature):
     body = json.dumps(
         {"model": model, "messages": messages, "temperature": temperature}
     ).encode("utf-8")
-    req = urllib.request.Request(
-        url,
-        data=body,
-        headers={
-            "Authorization": f"Bearer {token}",
-            "Content-Type": "application/json",
-            "Accept": "application/json",
-        },
-    )
-    try:
-        with urllib.request.urlopen(req, timeout=180) as resp:
-            status = resp.status
-            raw = resp.read().decode("utf-8", errors="replace")
-    except urllib.error.HTTPError as e:
-        raw = e.read().decode("utf-8", errors="replace") if e.fp else ""
-        raise RuntimeError(f"HTTP {e.code}: {raw[:300]}")
+    headers = {
+        "Authorization": f"Bearer {token}",
+        "Content-Type": "application/json",
+        "Accept": "application/vnd.github+json",
+        "X-GitHub-Api-Version": "2022-11-28",
+    }
+    # Follow redirects manually, re-sending the POST body each time.
+    # (urllib's default handler turns a redirected POST into a GET, which
+    # loses the body; the docs' curl example uses -L for this endpoint.)
+    current_url = url
+    chain = []
+    for _ in range(6):
+        req = urllib.request.Request(
+            current_url, data=body, headers=headers, method="POST"
+        )
+        opener = urllib.request.build_opener(NoRedirectHandler)
+        try:
+            with opener.open(req, timeout=180) as resp:
+                status = resp.status
+                raw = resp.read().decode("utf-8", errors="replace")
+            break
+        except urllib.error.HTTPError as e:
+            if e.code in (301, 302, 303, 307, 308) and e.headers.get("Location"):
+                chain.append(f"{e.code} {current_url}")
+                current_url = urllib.parse.urljoin(
+                    current_url, e.headers["Location"]
+                )
+                continue
+            raw = e.read().decode("utf-8", errors="replace") if e.fp else ""
+            raise RuntimeError(f"HTTP {e.code}: {raw[:300]}")
+    else:
+        raise RuntimeError(f"too many redirects: {' -> '.join(chain)}")
     try:
         data = json.loads(raw)
     except json.JSONDecodeError:
-        raise RuntimeError(f"non-JSON response (HTTP {status}): {raw[:300]}")
+        raise RuntimeError(
+            f"non-JSON response (HTTP {status}, redirects: {chain}): {raw[:300]}"
+        )
     return data["choices"][0]["message"]["content"]
 
 
+class NoRedirectHandler(urllib.request.HTTPRedirectHandler):
+    def redirect_request(self, req, fp, code, msg, headers, newurl):
+        return None
+
+
 def chat_completion(token, model, messages, temperature):
-    # Primary: models.github.ai with the publisher-prefixed model id.
-    # Fallback: the long-standing Azure endpoint, which takes the bare
-    # model name (no publisher prefix).
-    bare_model = model.split("/", 1)[-1]
-    attempts = [
-        (API_URL, model),
-        (API_URL_FALLBACK, bare_model),
-    ]
-    errors = []
-    for url, mdl in attempts:
-        try:
-            return _call_once(url, token, mdl, messages, temperature)
-        except Exception as e:  # noqa: BLE001 - collect and try next endpoint
-            errors.append(f"{url} (model={mdl}): {e}")
-    raise RuntimeError("all model endpoints failed: " + " | ".join(errors))
+    return _call_once(API_URL, token, model, messages, temperature)
 
 
 def parse_judge_reply(raw):
