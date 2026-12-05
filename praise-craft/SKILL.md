@@ -78,6 +78,9 @@ boss — not the interviewee. So when an interview finishes:
    the contributor to a coffee. Model phrasing (adapt to the user's
    language): "Thanks for your help. Now just send this md to your boss —
    I'll tell them they owe you a coffee."
+4. Phrase the reward so everyone can accept it: coffee, or whatever they
+   would rather have — some people avoid caffeine for religious or health
+   reasons. Whether it happens is the boss's call.
 
 The treat is a token, not the point, and it is culture-dependent: in a
 workplace where a boss treating staff is unusual, swap the coffee for an
@@ -85,9 +88,6 @@ equivalent small thanks, or let a plain, specific thank-you carry the
 ritual on its own. What every reaction in this skill is for is that the
 contributor leaves feeling their knowledge was actually drawn out and
 valued; praise is the means, not the goal.
-4. Phrase the reward so everyone can accept it: coffee, or whatever they
-   would rather have — some people avoid caffeine for religious or health
-   reasons. Whether it happens is the boss's call.
 
 ## Why this exists
 
