@@ -14,21 +14,27 @@ Handover documents fail because the person leaving cannot enumerate their own ta
 
 ## How to run it
 
+- At the start, ask for the name of the person handing over and their role or scope. You need the name before the first save: it goes into the file names and at the top of the memo, so a manager collecting several handovers can tell whose is whose and files never overwrite each other. The date needs no asking; use the current date.
 - Conduct the interview in the user's language.
 - Ask exactly one question at a time — and one topic per question. Do not bundle two items into a single question ("tell me about A and B"), and do not attach a checklist of sub-questions. A short example is fine to orient the user, but it must not read as a list they have to complete.
 - Keep each question short. Wait for the answer before moving on.
 - If the user finds the pace slow, offer fast mode: show the remaining topics of the current block as a short list and let them answer freely, in any order and any depth. Then follow up one topic at a time only where the answers are thin.
 - After each answer, record it in your working notes immediately.
 - At the end of each block, show a short summary of what you captured and ask if anything is missing.
-- Save progress to `handover-draft.md` as you go, so the interview can pause and resume.
+- Save progress to the draft file (see "File names and header") as you go, so the interview can pause and resume.
 - Never ask for actual passwords or secrets. Ask only where they are managed and who issues them.
 
 ## State, certainty and resume
 
-- Keep a state list at the top of `handover-draft.md`: every topic marked answered, unanswered, or to-confirm. Update it after each answer, not at the end.
+- Keep a state list at the top of the draft file, under its header: every topic marked answered, unanswered, or to-confirm. Update it after each answer, not at the end.
 - Record each answer's certainty with it: a confirmed fact, or the user's own estimate. Mark estimates as estimates in the memo; never silently upgrade a guess into a fact.
 - Block 4's "who to ask for each kind of problem" is a required item. Do not close the interview while it is unanswered; if the user genuinely does not know, record that as the answer — an unknown contact is itself a handover risk.
 - On resume, read the state list first and restart from the unanswered topics. Do not re-ask what is already answered.
+
+## File names and header
+
+- Draft: `handover-draft-<name>-<YYYY-MM-DD>.md`; finished memo: `handover-memo-<name>-<YYYY-MM-DD>.md`. Use the name as the user gave it, with spaces replaced by hyphens. Draft and memo share the same name-and-date part, so the pair is easy to match.
+- Both files start with a header before anything else: who is handing over (name), their role or scope, and the date. A memo whose author is only clear from its file name is not finished — the name belongs in the text too, because files get renamed and forwarded.
 
 ## The six blocks
 
@@ -70,7 +76,7 @@ This interview is long and persistent by design, and the person answering is giv
     3. Reference information (locations, access)
   - If the user objects to the order, swap it — the reader's habit beats the template.
 - Within each section, order items by importance x frequency: what hurts most and happens most often comes first.
-- Save the finished memo as `handover-memo.md`.
+- Save the finished memo under the memo file name from "File names and header", starting with the header (name, role or scope, date) before its sections.
 
 ## Done when
 
@@ -80,3 +86,4 @@ This interview is long and persistent by design, and the person answering is giv
 - No "to-confirm" item is left without a note saying what would confirm it.
 - The memo is ordered for its reader (pressure-first or daily-first) and, within sections, by importance x frequency.
 - The closing thanks names one specific thing the answers will save the successor from.
+- The draft and memo file names carry the creator's name and the date, and the memo's header names the creator, their role or scope, and the date.
