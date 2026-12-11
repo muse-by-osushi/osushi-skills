@@ -11,7 +11,10 @@ the AI feel from a draft.
 ## Quick start
 
 Each skill ships as a `SKILL.md`. Copy the skill's folder into your tool's
-skills directory:
+skills directory. The interview skills (handover-interview,
+onboarding-interview) work on their own, but installing the companion
+[praise-craft](praise-craft/) alongside them gives the full version of the
+reaction rules.
 
 - **Claude Code**: place the folder in `~/.claude/skills/<skill-name>/`
   (or `.claude/skills/<skill-name>/` per project) and it loads as a skill

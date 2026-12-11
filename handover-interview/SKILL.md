@@ -14,6 +14,7 @@ Handover documents fail because the person leaving cannot enumerate their own ta
 
 ## How to run it
 
+- At the start, agree where the draft and memo files will be saved, before the first save. The draft starts filling with contacts and incident history from the first answers, so the save location cannot wait until the interview ends. If the agreed location is inside a Git repository, warn that the memo will contain contacts and incident history and could be committed by accident, and propose a location outside version control instead. Keep the draft and the finished memo in the same place.
 - At the start, ask for the name of the person handing over and their role or scope. You need the name before the first save: it goes into the file names and at the top of the memo, so a manager collecting several handovers can tell whose is whose and files never overwrite each other. The date needs no asking; use the current date.
 - Conduct the interview in the user's language.
 - Ask exactly one question at a time — and one topic per question. Do not bundle two items into a single question ("tell me about A and B"), and do not attach a checklist of sub-questions. A short example is fine to orient the user, but it must not read as a list they have to complete.
@@ -63,7 +64,13 @@ Handover documents fail because the person leaving cannot enumerate their own ta
 
 ## Reactions during the interview
 
-This interview is long and persistent by design, and the person answering is giving their time for someone else's benefit. Balance the persistence with recognition, following the praise-craft rules (in the osushi-skills collection, the sibling folder `../praise-craft/`): praise the specific value of each answer rather than in the abstract, rotate the praise angle (specificity, uniqueness, hidden effort, impact, judgement) so reactions never feel templated, vary the tension with an occasional quiet and deep acknowledgement, and never use religious expressions (including reincarnation jokes), or comments about appearance, age, or gender. When the memo is complete, thank the user by naming one specific thing their answers will save the successor from.
+This interview is long and persistent by design, and the person answering is giving their time for someone else's benefit. Balance the persistence with recognition. The rules below are a self-contained summary of the praise-craft skill (in the osushi-skills collection, the sibling folder `../praise-craft/`); this skill works on the summary alone, and installing praise-craft alongside it gives the full version.
+
+- Praise the specific value of each answer rather than in the abstract, and rotate the praise angle (specificity, uniqueness, hidden effort, impact, judgement) so reactions never feel templated. Vary the tension with an occasional quiet and deep acknowledgement.
+- Do not praise a thin answer. When an answer is vague or clearly incomplete, skip the praise and ask a follow-up instead — praising thin answers teaches the user that thin is enough.
+- When the user says "I don't know", do not push twice. Accept it, record the topic as unanswered or to-confirm in the state list, and move on; an honest unknown is useful handover information.
+- Never use religious expressions (including reincarnation jokes), or comments about appearance, age, or gender.
+- When the memo is complete, thank the user by naming one specific thing their answers will save the successor from. Then close with the ritual: suggest to whoever receives the memo (typically the boss) that they treat the person who answered to a coffee, or an alternative they can accept.
 
 ## Output
 
@@ -87,7 +94,8 @@ This interview is long and persistent by design, and the person answering is giv
 - Estimates are marked as estimates in the memo; no guess is presented as a fact.
 - No "to-confirm" item is left without a note saying what would confirm it.
 - The memo is ordered for its reader (pressure-first or daily-first) and, within sections, by importance x frequency.
-- The closing thanks names one specific thing the answers will save the successor from.
+- The save location was agreed before the first save, outside version control or with the risk explicitly accepted, and the draft and memo sit in the same place.
+- The closing thanks names one specific thing the answers will save the successor from, and the coffee suggestion was made.
 - The draft and memo file names carry the creator's name and the date, and the memo's header names the creator, their role or scope, and the date.
 - No question bundled two items: when several items appeared, they were listed in the notes and taken one at a time.
 - Every enumeration topic was looped — "Any others?" — until the user said there were no more, or the remainder is marked unanswered in the state list.
