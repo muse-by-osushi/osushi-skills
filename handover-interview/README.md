@@ -22,6 +22,7 @@ Handover fails because tacit knowledge cannot be listed by its owner, and succes
 
 1. このリポジトリの `SKILL.md` を、スキル置き場の `handover-interview` フォルダにコピーします。
    - Claude Codeの場合：`~/.claude/skills/handover-interview/SKILL.md`
+   - 任意の相方として [`praise-craft`](../praise-craft/) も一緒に入れると、インタビュー中のリアクション（褒め方のローテーション、締めの儀式）が本格版になります。入れなくても、SKILL.md内の要約版の作法で動きます。
 2. AIに「引き継ぎの準備をしたい」と話しかけると、質問が始まります。
 3. 質問は6ブロック（業務の棚卸し／障害シナリオ／判断の勘所／人と連絡先／権限と置き場所／受け手への警告）。最後に、受け手が困る順に並べた `handover-memo.md` が出来上がります。
 
@@ -33,6 +34,7 @@ Handover fails because tacit knowledge cannot be listed by its owner, and succes
 
 ## 注意 / Notes
 
+- 成果物の保存先はインタビュー開始時に決めます。下書きには連絡先や障害履歴が入るため、Git管理下のフォルダは避けるのが安全です（誤commit防止）。
 - パスワード等の秘密情報そのものは質問しません（管理場所と払い出し担当まで）。
 - 質問への回答に勤務先の機密が含まれる場合は、取り扱いに注意してください。完成したメモの共有範囲は本人の責任で決めてください。
 

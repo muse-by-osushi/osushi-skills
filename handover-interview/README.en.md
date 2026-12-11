@@ -18,6 +18,7 @@ This skill replaces *writing* with *answering*. The AI does not get tired of ask
 
 1. Copy `SKILL.md` from this repository into a `handover-interview` folder in your skills directory.
    - For Claude Code: `~/.claude/skills/handover-interview/SKILL.md`
+   - Optionally install the companion skill [`praise-craft`](../praise-craft/) alongside it for the full version of the interview reactions (praise rotation, closing ritual). Without it, the summary rules inside `SKILL.md` still apply.
 2. Tell your agent: "Help me prepare my handover."
 3. The interview runs through six blocks:
    1. Inventory of work (recurring tasks, and what only you do)
@@ -38,6 +39,7 @@ GitHub Copilot supports the skills/plugin format, so it can be installed the sam
 
 ## Notes
 
+- The save location for the draft and memo is agreed at the start of the interview. The draft contains contacts and incident history, so keep it outside Git repositories to avoid accidental commits.
 - The skill never asks for passwords or secrets themselves — only where they are managed and who issues them.
 - Answers may contain employer-confidential information. Handle the resulting memo accordingly; deciding its sharing scope is your responsibility.
 
