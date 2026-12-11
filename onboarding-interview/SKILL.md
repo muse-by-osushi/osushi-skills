@@ -1,6 +1,6 @@
 ---
 name: onboarding-interview
-description: "Build a newcomer onboarding checklist by persistently interviewing all existing team members and merging their answers. Collects accounts, access, procedures and know-how by category, asks about past onboarding misses, merges multiple interviews with agreement, single-source and conflict handling, and outputs a checklist ordered by when each item is needed (first day, first week, first month) with where to apply, who approves, and lead times. Use when the user is preparing to onboard a new team member, or says 「オンボーディングの準備をしたい」「新人の受け入れ準備をしたい」."
+description: "Build a newcomer onboarding checklist by persistently interviewing all existing team members and merging their answers. Collects accounts, access, procedures and know-how by category, asks about past onboarding misses, merges multiple interviews with agreement, single-source and conflict handling, and outputs a checklist ordered by when each item is needed (first day, first week, first month) with where to apply, who approves, and lead times. Use when the user is preparing to onboard a new team member, or says 「オンボーディングの準備をしたい」「新人の受け入れ準備をしたい」. Also use for the merge phase alone: when the user asks to merge or integrate several members' onboarding answer files (onboarding-<対象>-<回答者>-<日付>.md) into one checklist, apply this skill's merge rules (agreement / single-source / conflict) instead of merging generically."
 ---
 
 # オンボーディング・ヒアリング
@@ -57,6 +57,11 @@ description: "Build a newcomer onboarding checklist by persistently interviewing
      - **名寄せはAI、裁定は人間**：同じシステムを人によって違う名前で呼ぶ（「勤怠システム」「打刻のやつ」）ので、用途や申請先から同一判定するのがAIの仕事。曖昧な一致は勝手に潰さず「要確認」に回す。最後に人間（リーダー）が見るのは「要確認リスト」だけで済む
      - **進捗管理**：「誰が回答済みか」の表がないと、聞き漏らした人の担当分が丸ごと抜ける
      - **集め方**：各自がバラバラの時間にAIと対話し、結果ファイルだけ集約フォルダに集める形なら、会議を開かずに済む。集めるのは「誰が・どの権限を持っているか」までで、パスワード自体は集めない
+   - **統合の具体的な手順（リーダーがやること）**：
+     1. 各自の回答ファイル `onboarding-<対象>-<回答者>-<日付>.md` を集約フォルダに集める。共有フォルダが使えない環境では、リーダーのチャットにファイルを添付して渡す形でもよい
+     2. リーダーがそのフォルダでAIを開き、スキル名を名指しして頼む：「onboarding-interviewの統合ルールで、このフォルダの全員分をマージして」。スキル名を言わないと、AIは汎用の統合をして3分類のルールが効かないことがある。ファイル名だけではスキルの発動は保証されない
+     3. AIは全ファイルの表を読み、名寄せして3分類で統合し、「要確認リスト」を出す
+     4. リーダーは要確認リストだけを見て裁定する
 4. **時期分けのチェックリスト化**
    - 集めたものを「初日に要る／1週間以内／1ヶ月以内」に並べる。申請先・承認者つき
    - 初日に要るものの中で、発行に日数がかかるものは先頭に置く
