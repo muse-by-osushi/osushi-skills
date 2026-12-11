@@ -13,13 +13,16 @@ so nothing surfaces two weeks later as "oh, I needed that account too".
 - A merge step for everyone's answers: agreement means confirmed, a single
   mention is still recorded, conflicts are flagged "to confirm" with who
   said what
-- The first person gets the full interview; everyone after answers only the
-  delta against the draft list, to keep the burden low
+- Two collection modes: everyone takes the full interview on their own PC
+  and the tables are merged (default), or a leader circulates a draft list
+  and everyone after the first answers only the delta (lighter, but serial)
 - Output is a checklist ordered by when each item is needed (first day /
   first week / first month), with where to apply, who approves, and lead
   times
 
-Pairs with [praise-craft](../praise-craft/) for the reaction craft.
+The reaction rules work standalone from the summary inside SKILL.md.
+Installing the companion [praise-craft](../praise-craft/) alongside gives
+the full version.
 
 ## License
 
